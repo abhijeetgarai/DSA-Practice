@@ -1,0 +1,27 @@
+static class Node{
+	int root;
+	int right;
+	int left;
+	Node(int root){
+		this.left=left;
+		this.right=right;
+		this.root=root;
+	}
+}
+static class BuildTree{
+	static int index=-1;
+	public static Node buildtree(int Nodes[]) {
+		index=0;
+		if(root==null) {
+			
+		}
+	}
+}
+public class BuildBinaryTree {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

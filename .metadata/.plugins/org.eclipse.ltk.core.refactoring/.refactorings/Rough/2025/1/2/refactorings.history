@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;factorial_iterative&apos; to &apos;fibonacci&apos;&#x0D;&#x0A;- Original project: &apos;Rough&apos;&#x0D;&#x0A;- Original element: &apos;factorial_iterative&apos;&#x0D;&#x0A;- Renamed element: &apos;fibonacci&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;factorial_iterative&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;{factorial_iterative.java[factorial_iterative" matchStrategy="1" name="fibonacci" qualified="false" references="true" similarDeclarations="false" stamp="1736260836856" textual="false" version="1.0"/>
+</session>
